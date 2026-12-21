@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Phaniwa et Natta//Invitation de mariage//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:religieux-20270128@phaniwa-natta
+DTSTAMP:20261221T000000Z
+DTSTART:20270128T090000Z
+SUMMARY:Mariage religieux de Phaniwa Zié et Natta
+LOCATION:Grande Mosquée du quartier Libreville\, Odienné\, Côte d'Ivoire
+END:VEVENT
+BEGIN:VEVENT
+UID:reception-20270128@phaniwa-natta
+DTSTAMP:20261221T000000Z
+DTSTART:20270128T113000Z
+SUMMARY:Réception de Phaniwa Zié et Natta
+LOCATION:Domicile de la mariée
+END:VEVENT
+BEGIN:VEVENT
+UID:danse-20270130@phaniwa-natta
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Danse de réjouissance de Phaniwa Zié et Natta
+DESCRIPTION:Horaire à préciser auprès des contacts de renseignements.
+LOCATION:Domicile de la mariée
+END:VEVENT
+END:VCALENDAR
