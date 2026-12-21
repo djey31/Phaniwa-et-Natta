@@ -1,5 +1,23 @@
 "use strict";
 
+// Le faire-part s’ouvre sur le monogramme. Les liens directs vers une section
+// restent accessibles, et le contenu apparaît normalement si JavaScript est désactivé.
+const entryButton = document.getElementById("open-invitation");
+const details = document.getElementById("site-details");
+function openInvitation() {
+  document.documentElement.classList.remove("invitation-gate");
+  details.classList.add("revealing");
+  window.scrollTo(0, 0);
+  document.getElementById("couple-title").focus({preventScroll:true});
+  details.addEventListener("animationend", () => details.classList.remove("revealing"), {once:true});
+}
+entryButton.addEventListener("click", openInvitation);
+window.addEventListener("hashchange", () => {
+  if (location.hash && document.documentElement.classList.contains("invitation-gate")) {
+    document.documentElement.classList.remove("invitation-gate");
+  }
+});
+
 // Odienné (Côte d’Ivoire) utilise UTC+0. Ce compte à rebours ne dépend pas du fuseau du visiteur.
 const weddingTime = new Date("2027-01-28T09:00:00Z").getTime();
 const weddingEnd = new Date("2027-01-31T00:00:00Z").getTime();

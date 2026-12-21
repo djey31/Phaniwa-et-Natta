@@ -10,10 +10,21 @@
   <meta property="og:title" content="Phaniwa Zié &amp; Natta — Notre mariage">
   <meta property="og:description" content="28 &amp; 30 janvier 2027 · Odienné, Côte d’Ivoire">
   <title>Phaniwa Zié &amp; Natta — Mariage</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <script>if (!location.hash) document.documentElement.classList.add("invitation-gate");</script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body>
+  <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+    <div class="welcome-card">
+      <span class="welcome-arch" aria-hidden="true"></span>
+      <p class="eyebrow welcome-label">Invitation au mariage</p>
+      <h1 class="welcome-initials" id="welcome-title" aria-label="P et N"><span>P</span><em>&amp;</em><span>N</span></h1>
+      <img class="welcome-rings" src="assets/images/alliances.webp" width="1774" height="887" alt="" aria-hidden="true">
+      <button class="button button-primary welcome-button" type="button" id="open-invitation">Voir l’invitation</button>
+    </div>
+  </section>
+  <div id="site-details">
   <a class="skip" href="#invitation">Aller à l’invitation</a>
   <header class="site-header">
     <div class="shell header-inner">
@@ -29,18 +40,14 @@
 
   <main>
     <section class="hero" id="accueil">
-      <div class="hero-decoration" aria-hidden="true">
-        <span class="leaf leaf-one"></span><span class="leaf leaf-two"></span><span class="leaf leaf-three"></span>
-        <span class="leaf leaf-four"></span><span class="leaf leaf-five"></span>
-      </div>
       <div class="shell hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span class="small-rule"></span> Invitation au mariage</p>
-          <h1>Phaniwa Zié <span class="ampersand">&amp;</span><br><em>Natta</em></h1>
+          <h1 id="couple-title" tabindex="-1">Phaniwa Zié <span class="ampersand">&amp;</span><br><em>Natta</em></h1>
           <p class="hero-date"><span>28</span> <span class="date-join">&amp;</span> <span>30</span> janvier 2027</p>
           <p class="hero-location">Odienné · Côte d’Ivoire</p>
           <p class="hero-message">Deux cœurs, une union, une joie à partager avec vous.</p>
-          <a class="button button-primary hero-button" href="#invitation">Ouvrir l’invitation <span class="tiny-spark" aria-hidden="true">✦</span></a>
+          <a class="button button-primary hero-button" href="#invitation">Découvrir notre mariage <span class="tiny-spark" aria-hidden="true">✦</span></a>
         </div>
         <div class="portrait-composition" aria-label="Les futurs mariés">
           <div class="portrait-backdrop" aria-hidden="true"></div>
@@ -49,10 +56,10 @@
             <figcaption>Phaniwa Zié</figcaption>
           </figure>
           <figure class="portrait portrait-bride">
-            <div class="portrait-frame"><img src="assets/images/natta.webp" width="540" height="960" alt="Portrait de Natta"></div>
+            <div class="portrait-frame"><img src="assets/images/natta.webp" width="1024" height="1536" alt="Portrait de Natta"></div>
             <figcaption>Natta</figcaption>
           </figure>
-          <div class="rings" aria-hidden="true"><span></span><span></span></div>
+          <div class="rings" aria-hidden="true"><img src="assets/images/alliances.webp" width="1774" height="887" alt=""></div>
         </div>
       </div>
       <div class="shell hero-end"><span></span><p>Le bonheur se partage</p><span></span></div>
@@ -129,19 +136,14 @@
 
     <section id="uniforme" class="uniform-section section">
       <div class="shell uniform-grid">
-        <div class="color-story">
-          <p class="eyebrow">Les couleurs du mariage</p>
-          <h2>Vert printemps<br><em>&amp; blanc</em></h2>
-          <div class="swatches">
-            <figure><div class="swatch swatch-green" role="img" aria-label="Échantillon vert printemps"></div><figcaption>Vert printemps</figcaption></figure>
-            <figure><div class="swatch swatch-white" role="img" aria-label="Échantillon blanc"></div><figcaption>Blanc</figcaption></figure>
-          </div>
+        <div class="uniform-intro">
+          <div class="flourish left" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+          <h2>L’uniforme</h2>
+          <p>Pour commander votre uniforme, contactez <strong>Phanouwa Kady</strong>.</p>
         </div>
         <div class="uniform-card">
-          <p class="eyebrow">Uniforme</p>
           <h3>2 000 <span>F CFA</span></h3>
           <p class="per-piece">par morceau</p>
-          <p>Pour commander votre uniforme, contactez <strong>Phanouwa Kady</strong>.</p>
           <a class="button button-primary" href="https://wa.me/2250584050027?text=Bonjour%2C%20je%20souhaite%20me%20renseigner%20sur%20l%27uniforme%20du%20mariage%20de%20Phaniwa%20Zi%C3%A9%20et%20Natta." target="_blank" rel="noopener noreferrer">Contacter sur WhatsApp</a>
           <a class="telephone" href="tel:+2250584050027">+225 05 84 05 00 27</a>
         </div>
@@ -209,5 +211,6 @@
     <img src="assets/images/affiche.webp" alt="Faire-part officiel détaillant les dates des 28 et 30 janvier 2027, le programme, l’uniforme et les contacts." loading="lazy" width="1024" height="1428">
     <a class="button button-primary" href="assets/images/affiche.webp" download="faire-part-phaniwa-natta.webp">Télécharger le faire-part</a>
   </dialog>
+  </div>
 </body>
 </html>

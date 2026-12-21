@@ -69,18 +69,9 @@ h3,h4{font-family:var(--serif);font-weight:700;line-height:1.05;color:var(--fore
 .portrait-frame{position:relative;overflow:hidden;aspect-ratio:0.73;border-radius:49% 49% 5px 5px;border:6px solid white;box-shadow:0 12px 30px rgba(37,74,49,.13);background:#d7e8c8}
 .portrait-frame img{display:block;width:100%;height:100%;object-fit:cover}
 .portrait-groom img{object-position:center 21%}
-.portrait-bride img{object-position:center 19%;transform:scale(1.23);transform-origin:53% 24%}
+.portrait-bride img{object-position:center 14%;transform:scale(1.68);transform-origin:52% 21%}
 .portrait figcaption{font-family:var(--serif);color:var(--forest);font-size:1.8rem;line-height:1.2;margin-top:12px}
 .rings{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;width:78px;height:69px;background:var(--offwhite);border:1px solid #bad6a9;border-radius:50%;box-shadow:0 6px 18px #3b5f3520}
-.rings span{width:27px;height:31px;border:2px solid #9aab54;border-radius:50%;transform:rotate(-25deg)}
-.rings span+span{margin-left:-9px;transform:rotate(25deg)}
-.hero-decoration{pointer-events:none;position:absolute;right:-58px;top:-20px;width:345px;height:480px;opacity:.34;transform:rotate(-12deg)}
-.leaf{position:absolute;width:135px;height:66px;background:#a7d47b;border-radius:100% 0 100% 0;transform-origin:0 100%}
-.leaf-one{left:60px;top:83px;transform:rotate(-29deg)}
-.leaf-two{left:122px;top:153px;transform:rotate(30deg)}
-.leaf-three{left:150px;top:225px;transform:rotate(-33deg)}
-.leaf-four{left:198px;top:299px;transform:rotate(29deg)}
-.leaf-five{left:230px;top:370px;transform:rotate(-32deg)}
 .hero-end{display:flex;gap:18px;align-items:center;justify-content:center;color:#60785a;position:relative;z-index:1}
 .hero-end span{height:1px;background:#bed3b0;flex:1}
 .hero-end p{font-family:var(--serif);font-style:italic;font-size:1.15rem;white-space:nowrap}
@@ -127,14 +118,6 @@ h3,h4{font-family:var(--serif);font-weight:700;line-height:1.05;color:var(--fore
 
 .uniform-section{background:linear-gradient(115deg,#eef8e5,#f9fcf6);border-block:1px solid #e2edd9}
 .uniform-grid{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}
-.color-story h2{margin:15px 0 30px}
-.color-story h2 em{color:var(--green);font-weight:400}
-.swatches{display:flex;gap:21px}
-.swatches figure{display:flex;align-items:center;gap:8px;flex-direction:column}
-.swatch{width:84px;aspect-ratio:1;border-radius:50%;border:5px solid white;box-shadow:0 0 0 1px #cfdfc5}
-.swatch-green{background:#b7df83}
-.swatch-white{background:white}
-.swatches figcaption{font-size:.89rem;color:var(--forest)}
 .uniform-card{padding:34px;background:white;border:1px solid var(--line);border-radius:5px}
 .uniform-card h3{font-size:4rem;font-weight:400;margin:12px 0 0;letter-spacing:-.04em}
 .uniform-card h3 span{font-size:1.65rem;letter-spacing:0}
@@ -206,10 +189,8 @@ dialog .button{width:100%}
   .portrait-frame{border-width:5px;aspect-ratio:.77}
   .portrait figcaption{font-size:1.5rem;margin-top:9px}
   .rings{width:61px;height:54px;bottom:7px}
-  .rings span{width:21px;height:25px}
   .hero-end{gap:10px}
   .hero-end p{font-size:1.05rem}
-  .hero-decoration{right:-150px;top:100px}
   .invite .families,.families{font-size:1rem;margin-top:20px}
   .blessing{font-size:1.32rem;margin-top:21px}
   .countdown-section{padding:36px 0}
@@ -230,7 +211,6 @@ dialog .button{width:100%}
   .uniform-grid,.confirmation-grid{gap:32px}
   .uniform-card,.rsvp-form{padding:22px}
   .uniform-card h3{font-size:3.5rem}
-  .color-story h2{margin-bottom:24px}
   .contact-section{padding:35px 0}
   .contact-actions{justify-content:flex-start}
   .contact-actions>.button{width:100%}
@@ -249,4 +229,79 @@ dialog .button{width:100%}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+/* Écran d'ouverture : visible uniquement pour une visite sans ancre directe.
+   Sans JavaScript, l'invitation reste lisible immédiatement. */
+.welcome{display:none}
+html.invitation-gate .welcome{display:grid}
+html.invitation-gate #site-details{display:none}
+.welcome{
+  min-height:100vh;min-height:100svh;place-items:center;position:relative;
+  isolation:isolate;overflow:hidden;padding:38px 23px;
+  background:linear-gradient(130deg,#d9eac161,#fff2 48%,#c6e1ab50),
+    url('assets/images/floral.webp') center / cover no-repeat, #f3f8e9;
+}
+.welcome::before,.welcome::after{
+  content:"";position:absolute;z-index:-1;inset:23px;border:1px solid #90ab75;pointer-events:none;
+}
+.welcome::after{inset:30px;border-color:#bbd1a7}
+.welcome-card{
+  position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  width:min(530px,100%);min-height:545px;gap:0;padding:62px 30px 56px;
+  background:linear-gradient(170deg,#fff,#f9fcf5);border:1px solid #b9d1a6;border-radius:270px 270px 8px 8px;
+  box-shadow:0 24px 65px #33523218;
+}
+.welcome-arch{position:absolute;inset:11px;border:1px solid #dfead7;border-radius:250px 250px 5px 5px;pointer-events:none}
+.welcome-label{font-size:.77rem;letter-spacing:.22em;margin-bottom:18px}
+.welcome-initials{
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-weight:400;font-size:clamp(5rem,15vw,9.4rem);line-height:1;
+  letter-spacing:-.08em;color:var(--forest);margin:5px 0 7px;
+}
+.welcome-initials em{font-size:.44em;letter-spacing:0;font-weight:400;color:#83a665;margin-inline:.12em .17em}
+.welcome-rings{display:block;width:178px;height:auto;margin:0 auto 25px;filter:drop-shadow(0 6px 6px #52411c17)}
+.welcome-button{padding:15px 34px;min-height:54px;border-radius:30px;font-weight:400;letter-spacing:.045em;font-size:1.04rem;box-shadow:0 6px 16px #2b4a2520}
+#site-details.revealing{animation:invite-reveal .55s ease-out both}
+@keyframes invite-reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+#couple-title:focus{outline:none}
+@media(max-width:600px){
+  .welcome{padding:28px 28px}
+  .welcome::before{inset:13px}.welcome::after{inset:19px}
+  .welcome-card{min-height:465px;padding:54px 15px 45px;box-shadow:0 18px 45px #33523216}
+  .welcome-rings{width:142px;margin-bottom:22px}
+  .welcome-initials{font-size:clamp(4.4rem,20vw,7.3rem)}
+  .welcome-label{font-size:.72rem;letter-spacing:.16em}
+}
+@media(max-height:560px){
+  .welcome-card{min-height:0;padding-top:42px;padding-bottom:38px}
+  .welcome-initials{font-size:clamp(4rem,13vw,7rem);margin-block:8px 12px}
+  .welcome-label{margin-bottom:10px}
+}
+
+/* Détails graphiques du faire-part : la palette n'est pas un code vestimentaire. */
+.hero{
+  background:linear-gradient(105deg,#fffffff2 5%,#fbfdf8e8 48%,#e0f0d0a6 100%),
+    url('assets/images/floral.webp') center / cover no-repeat, var(--spring-pale);
+}
+.rings{width:104px;height:76px;border-radius:50%;bottom:4px;background:linear-gradient(145deg,#fff,#fafcf6)}
+.rings img{width:86px;height:auto;display:block;filter:drop-shadow(0 4px 4px #604d2430)}
+.uniform-section{padding:64px 0}
+.uniform-intro h2{margin-bottom:20px}
+.uniform-intro p{color:var(--muted);max-width:380px}
+.uniform-card{padding:34px 38px;display:grid;grid-template-columns:1fr;justify-items:start;gap:0}
+.uniform-card h3{margin-top:0}
+.uniform-card .button{margin-top:18px}
+.uniform-card .telephone{margin-top:10px}
+@media(max-width:760px){
+  .hero{background:linear-gradient(160deg,#fffffff5 5%,#f8fcf0df 53%,#e2f1d4b8 100%),
+    url('assets/images/floral.webp') center center / cover no-repeat}
+  .rings{width:79px;height:58px;bottom:7px}
+  .rings img{width:66px}
+  .uniform-section{padding:55px 0}
+  .uniform-card{padding:24px}
+}
+@media(max-height:560px){
+  .welcome-card{min-height:0;padding:38px 15px 30px}
+  .welcome-rings{width:110px;margin-bottom:12px}
 }
