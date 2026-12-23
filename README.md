@@ -14,15 +14,15 @@ Pour un aperçu local, ouvrir `index.html` dans le navigateur (ou servir le doss
 
 ## Mettre à jour un dépôt déjà publié
 
-Remplacer `index.html`, `style.css`, `script.js` à la racine du dépôt et remplacer `assets/images/natta.webp` par le portrait rénové et ajouter `assets/images/alliances.webp` et `assets/images/floral.webp`. Il n’est pas nécessaire de modifier les paramètres GitHub Pages.
+Remplacer les fichiers `index.html`, `style.css`, `script.js` et `mariage.ics` ainsi que le contenu du dossier `assets` par ceux de la nouvelle archive. Ajouter `assets/images/uniforme.jpg`. Supprimer l’ancien fichier `assets/images/affiche.webp` du dépôt pour qu’il ne reste plus accessible par son ancienne adresse. Il n’est pas nécessaire de modifier les paramètres GitHub Pages.
 
 ## Fichiers
 
 - `index.html` : contenu, coordonnées, programme et liens.
 - `style.css` : design, polices locales, adaptations mobiles. Les couleurs principales se trouvent dans `:root`.
-- `script.js` : compte à rebours en heure d’Odienné (UTC+0), partage, faire-part et confirmation par WhatsApp.
-- `mariage.ics` : les trois rendez-vous à importer dans un calendrier.
-- `assets/images/` : portrait original de Phaniwa, portrait de Natta retouché par IA, ornements floraux et alliances générés pour le site, et faire-part fourni.
+- `script.js` : compte à rebours en heure d’Odienné (UTC+0), ouverture de l’invitation, partage et confirmation par WhatsApp.
+- `mariage.ics` : les quatre rendez-vous à importer dans un calendrier.
+- `assets/images/` : portrait original de Phaniwa, portrait de Natta retouché par IA, ornements floraux et alliances générés pour le site, et photo du pagne fournie.
 - `assets/fonts/` : polices locales Cormorant Garamond et Jost (licences SIL Open Font License incluses).
 
 ## À vérifier avant publication
@@ -32,6 +32,6 @@ Remplacer `index.html`, `style.css`, `script.js` à la racine du dépôt et remp
 - L’heure de la danse du 30 janvier n’apparaît pas sur le faire-part. Elle reste volontairement à préciser. Les adresses du domicile ne sont pas inventées.
 - Le vert printemps et le blanc sont uniquement la palette graphique du faire-part, et aucun code vestimentaire n’est indiqué.
 - Obtenir l’accord du couple pour publier les portraits et numéros de téléphone. Toute invitation hébergée sur un GitHub Pages public sera accessible aux personnes ayant le lien. La balise `noindex` demande aux moteurs de ne pas indexer la page mais ne constitue pas un contrôle d’accès.
-- Le téléchargement du calendrier contient les horaires de début, sans heure de fin inventée, et un événement sans horaire le 30 janvier.
+- Le téléchargement du calendrier contient les horaires de début, sans heure de fin inventée, et les événements sans horaire des 26 et 30 janvier. Le compte à rebours vise le mariage religieux du 28 janvier. Les choix de confirmation restent ceux des 28 et 30 janvier, la mise en chambre n’étant pas indiquée comme ouverte à tous les invités.
 
 Pour déplacer les dates, modifier `index.html`, le fuseau/date dans `script.js` et les événements dans `mariage.ics`.

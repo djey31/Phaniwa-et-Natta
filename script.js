@@ -60,12 +60,6 @@ rsvpForm.addEventListener("submit", event => {
   window.location.href = url;
 });
 
-const posterDialog = document.getElementById("poster-dialog");
-const posterLink = document.getElementById("poster-link");
-if (typeof posterDialog.showModal === "function") {
-  posterLink.addEventListener("click", event => { event.preventDefault(); posterDialog.showModal(); });
-  document.getElementById("close-poster").addEventListener("click", () => posterDialog.close());
-}
 
 // Le partage fonctionne sur les téléphones compatibles ou copie le lien sur les autres navigateurs.
 const shareButton = document.getElementById("share-button");
@@ -77,7 +71,7 @@ if (navigator.share || navigator.clipboard) {
     url.hash = "";
     try {
       if (navigator.share) {
-        await navigator.share({ title: "Mariage de Phaniwa Zié & Natta", text: "28 et 30 janvier 2027 à Odienné", url: url.href });
+        await navigator.share({ title: "Mariage de Phaniwa Zié & Natta", text: "26, 28 et 30 janvier 2027 à Odienné", url: url.href });
       } else {
         await navigator.clipboard.writeText(url.href);
         shareStatus.textContent = "Lien de l’invitation copié.";
