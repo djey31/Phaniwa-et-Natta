@@ -8,6 +8,7 @@ UID:chambre-20270126@phaniwa-natta
 DTSTAMP:20261223T000000Z
 DTSTART:20270126T160000Z
 SUMMARY:Mise en chambre
+LOCATION:Domicile de la mariée\, quartier Libreville\, Odienné
 END:VEVENT
 BEGIN:VEVENT
 UID:religieux-20270128@phaniwa-natta
@@ -21,13 +22,13 @@ UID:reception-20270128@phaniwa-natta
 DTSTAMP:20261221T000000Z
 DTSTART:20270128T113000Z
 SUMMARY:Réception de Phaniwa Zié et Natta
-LOCATION:Domicile de la mariée
+LOCATION:Domicile de la mariée\, quartier Libreville\, Odienné
 END:VEVENT
 BEGIN:VEVENT
 UID:danse-20270130@phaniwa-natta
 DTSTAMP:20261221T000000Z
 DTSTART:20270130T190000Z
 SUMMARY:Danse de réjouissance de Phaniwa Zié et Natta
-LOCATION:Domicile de la mariée
+LOCATION:Domicile de la mariée\, quartier Libreville\, Odienné
 END:VEVENT
 END:VCALENDAR
